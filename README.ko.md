@@ -6,7 +6,7 @@
 
 **기술 포트폴리오 · 사내 업무용 프로그램 · 문서 공개 전용**
 
-[English](README.md) · [시스템 아키텍처](docs/ARCHITECTURE.md) · [기술 문제 해결 사례](docs/ENGINEERING_CASE_STUDIES.md) · [검증 결과](docs/VALIDATION.md)
+[English](README.md) · [시스템 아키텍처](docs/ARCHITECTURE.ko.md) · [기술 문제 해결 사례](docs/ENGINEERING_CASE_STUDIES.ko.md) · [검증 결과](docs/VALIDATION.ko.md)
 
 > 본 저장소는 실제 사내 업무용 애플리케이션의 기술적 설계와 개발 경험을 소개합니다. 구현 소스, 실제 도면, 학습 가중치, 실행 파일, 운영 설정 및 조직별 업무 규칙은 포함하지 않습니다.
 
@@ -56,7 +56,7 @@ flowchart TD
 | 오프라인 설치 | 신규 Windows 시험 환경에서 WSL 가져오기, CUDA 및 YOLO 실제 검사 통과. 후속 OCR 메모리 오류로 중단되어 개선 수행 |
 | 데스크톱 호환성 | 기존 설치 환경에서 Shift+Space 한글 전환 및 기존 창 표시 방식 복원 확인 |
 
-OCR 입력 감소는 실제 GPU 처리시간 단축이나 OCR 정확도 향상 수치가 아닙니다. 저사양 GPU에서의 최종 OCR 추론과 신규 PC 전체 설치 완료는 제공된 기록으로 검증되지 않았습니다. 자세한 내용은 [검증 문서](docs/VALIDATION.md)를 참고하십시오.
+OCR 입력 감소는 실제 GPU 처리시간 단축이나 OCR 정확도 향상 수치가 아닙니다. 저사양 GPU에서의 최종 OCR 추론과 신규 PC 전체 설치 완료는 제공된 기록으로 검증되지 않았습니다. 자세한 내용은 [검증 문서](docs/VALIDATION.ko.md)를 참고하십시오.
 
 ## 5. 주요 기술 스택
 
@@ -64,18 +64,18 @@ Python, PySide6/Qt, PyMuPDF, OpenCV, NumPy, Ultralytics YOLO, PyTorch, PaddleOCR
 
 ## 6. 기술 문서
 
-심화 문서는 영문으로 작성했으며 다음 내용을 다룹니다.
+모든 심화 문서는 한국어와 영어로 제공됩니다. 각 문서 상단에서 영문 원문으로 이동할 수 있습니다.
 
 | 문서 | 설명 |
 | --- | --- |
-| [Architecture](docs/ARCHITECTURE.md) | 구성요소, 처리 경계 및 작업 상태 설계 |
-| [AI Pipeline](docs/AI_PIPELINE.md) | 인식과 정합, 변경 후보 및 사용자 확인 |
-| [Performance](docs/PERFORMANCE.md) | GPU 메모리, 캐시, 배치 및 성능 측정 |
-| [Offline Deployment](docs/OFFLINE_DEPLOYMENT.md) | 신규 PC 설치 및 장애 대응 |
-| [Engineering Case Studies](docs/ENGINEERING_CASE_STUDIES.md) | 실제 발생한 문제와 개선 방식, 설계 트레이드오프 |
-| [Development History](docs/DEVELOPMENT_HISTORY.md) | 분석 엔진부터 통합 배포까지의 발전 과정 |
-| [Validation](docs/VALIDATION.md) | 실제 시험·모의시험 및 미검증 사항 구분 |
-| [Rights and Scope](docs/RIGHTS_AND_SCOPE.md) | 문서 공개 범위와 제3자 권리 |
+| [시스템 아키텍처](docs/ARCHITECTURE.ko.md) | 구성요소, 처리 경계 및 작업 상태 설계 |
+| [AI 파이프라인](docs/AI_PIPELINE.ko.md) | 인식과 정합, 변경 후보 및 사용자 확인 |
+| [성능 최적화](docs/PERFORMANCE.ko.md) | GPU 메모리, 캐시, 배치 및 성능 측정 |
+| [오프라인 배포](docs/OFFLINE_DEPLOYMENT.ko.md) | 신규 PC 설치 및 장애 대응 |
+| [엔지니어링 문제 해결 사례](docs/ENGINEERING_CASE_STUDIES.ko.md) | 실제 발생한 문제와 개선 방식, 설계 트레이드오프 |
+| [개발 이력](docs/DEVELOPMENT_HISTORY.ko.md) | 분석 엔진부터 통합 배포까지의 발전 과정 |
+| [검증 및 한계](docs/VALIDATION.ko.md) | 실제 시험·모의시험 및 미검증 사항 구분 |
+| [권리 및 공개 범위](docs/RIGHTS_AND_SCOPE.ko.md) | 문서 공개 범위와 제3자 권리 |
 
 ## 7. 공개 범위
 
